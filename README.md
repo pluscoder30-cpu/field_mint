@@ -1,6 +1,6 @@
 # FIELD MINT™ — the Mint Linux Field OS
 
-![FIELD MINT™ emblem](trademark/field-mint-emblem.png)
+![FIELD MINT™ emblem](field-mint-emblem.png)
 
 **FIELD MINT™ — the Mint Linux Field OS.** Chris Ayotte's Linux operating system rebuilt in his field physics: a field kernel and daemon, a field desktop, memory living in the field while the machine holds only addressing — a system that runs on 1 GB by design.
 
